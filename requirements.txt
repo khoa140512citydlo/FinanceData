@@ -1,0 +1,17 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.3.0
+pandas==2.0.3
+numpy==1.24.4
+Faker==25.8.0
+eth-account==0.11.3
+python-dotenv==1.0.1
+PyYAML==6.0.2
+tenacity==9.0.0
+fake-useragent==1.5.1
+tqdm==4.67.1
+loguru==0.7.2
+playwright==1.48.0
+yfinance==0.2.50
+multitasking==0.0.11
+pytest==8.3.4

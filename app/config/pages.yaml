@@ -1,0 +1,60 @@
+sector_pages:
+  - name: financial_services
+    source: yahoo_public_financial_services
+    url: https://finance.yahoo.com/sectors/financial-services/financial-data-stock-exchanges/
+    sector: Financial Services
+    raw_name: financial_data_stock_exchanges
+    page_size: 100
+    max_pages: 1
+
+market_pages:
+  - name: most_active
+    source: yahoo_public_most_active
+    url: https://finance.yahoo.com/markets/stocks/most-active/
+    sector: US Stocks
+    raw_name: stocks_most_active
+    page_size: 100
+    max_pages: 4
+  - name: gainers
+    source: yahoo_public_gainers
+    url: https://finance.yahoo.com/markets/stocks/gainers/
+    sector: US Stocks
+    raw_name: stocks_gainers
+    page_size: 100
+    max_pages: 4
+  - name: losers
+    source: yahoo_public_losers
+    url: https://finance.yahoo.com/markets/stocks/losers/
+    sector: US Stocks
+    raw_name: stocks_losers
+    page_size: 100
+    max_pages: 4
+  - name: trending
+    source: yahoo_public_trending
+    url: https://finance.yahoo.com/markets/stocks/trending/
+    sector: US Stocks
+    raw_name: stocks_trending
+    page_size: 100
+    max_pages: 4
+  - name: weekly_gainers
+    source: yahoo_public_52_week_gainers
+    url: https://finance.yahoo.com/markets/stocks/52-week-gainers/
+    sector: US Stocks
+    raw_name: stocks_52_week_gainers
+    page_size: 100
+    max_pages: 4
+  - name: weekly_losers
+    source: yahoo_public_52_week_losers
+    url: https://finance.yahoo.com/markets/stocks/52-week-losers/
+    sector: US Stocks
+    raw_name: stocks_52_week_losers
+    page_size: 100
+    max_pages: 4
+crypto_pages:
+  - name: crypto_all
+    source: yahoo_public_crypto_all
+    url: https://finance.yahoo.com/markets/crypto/all/
+    sector: Cryptocurrency
+    raw_name: crypto_listing
+    page_size: 100
+    max_pages: 4

@@ -1,0 +1,12 @@
+stocks:
+  - JPM
+  - BAC
+  - C
+  - MS
+  - GS
+  - ICE
+  - CME
+  - NDAQ
+crypto:
+  - BTC-USD
+  - ETH-USD

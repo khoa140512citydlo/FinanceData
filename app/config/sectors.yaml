@@ -1,0 +1,7 @@
+financial_services:
+  name: Financial Services
+  url: https://finance.yahoo.com/sectors/financial-services/financial-data-stock-exchanges/
+  default_asset_type: Stock
+crypto:
+  name: Cryptocurrency
+  default_asset_type: Crypto

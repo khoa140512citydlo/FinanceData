@@ -1,0 +1,9 @@
+services:
+  yahoo-finance-crawler:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    command: python -m app.main
